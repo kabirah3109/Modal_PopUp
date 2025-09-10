@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day 10 | Modal_PopUp | Quote of the Day</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Quote of the Day</h1>
+        <p>Click below to receive wisdom, calm, and clarity</p>
+        <button id="openModal" class="btn">Open Quote</button>
+    </div>
+
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-body">
+                <blockquote id="quoteText">
+                    "You don't have to be perfect. You just have to show up."
+                </blockquote>
+                <cite id="quoteAuthor">— Unknown</cite>
+            </div>
+            <footer class="modal-footer">
+                <button id="newQuote" class="btn">New Quote</button>
+                <button id="closeModal" class="close-btn">✕ Close</button>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
